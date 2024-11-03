@@ -6,3 +6,5 @@ Welcome to the Data-and-Code-A2 wiki!
 <img width="1463" alt="Screenshot 2024-10-25 at 12 10 59 pm" src="https://github.com/user-attachments/assets/71eee8e6-4f12-4c5b-bded-51f8dbc9a69d">
 
 <img width="1470" alt="Screenshot 2024-11-03 at 3 35 24 pm" src="https://github.com/user-attachments/assets/654686da-cc2f-4eae-8c20-fab848dd3fb4">
+
+![A Heores Journey](https://github.com/user-attachments/assets/252435ee-c131-49b7-a5ed-e8e85905631e)
