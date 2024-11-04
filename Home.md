@@ -2,7 +2,7 @@ Welcome to the Data-and-Code-A2 wiki!
 Images Used:
 
 
-![Game](https://github.com/user-attachments/assets/037656b8-eca7-45a4-9c72-ed7e6ecad21e)
+![Game](https://github.com/user-attachments/assets/d05cd339-a59e-403b-873b-50dda3ed60b6)
 
 <img width="1470" alt="Title" src="https://github.com/user-attachments/assets/3002abe4-f799-45b3-a56b-80a8faea21ab">
 
