@@ -1,7 +1,8 @@
 Welcome to the Data-and-Code-A2 wiki!
 Images Used:
 
-![A Heores Journey](https://github.com/user-attachments/assets/252435ee-c131-49b7-a5ed-e8e85905631e)
+
+![Game](https://github.com/user-attachments/assets/037656b8-eca7-45a4-9c72-ed7e6ecad21e)
 
 <img width="1470" alt="Title" src="https://github.com/user-attachments/assets/3002abe4-f799-45b3-a56b-80a8faea21ab">
 
